@@ -1,0 +1,1 @@
+i was able to start the project by adding the bird asset, added the physics to it and created the boundary for it but i have encountered an issue where the code that i need to write for the bird does not effect the program at all.
