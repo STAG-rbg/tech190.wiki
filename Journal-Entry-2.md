@@ -1,0 +1,3 @@
+Tony H. Wu Professor Su Tech-190 8 September 2023 Journal Entry 2
+
+After my class last week i had the issue with which i loss the font losing the score counter for the game I attemped to research the cause of my issue but was unable to find the solution to my problems. I deleted the unity engine and reinstalled it but nothing changed. after contacting the tutors I hope that they can help me with my issue.
