@@ -1,0 +1,2 @@
+After my work with the unity game engine on the flappy bird project I am ready to record it after trying to record and practicing over and over again in which I was able to review my code and still remember how it works. I have finally recorded it and sent it over to Professor Su 
+I now can confidently say that I am excited to start to work on my own game for my midterm.
