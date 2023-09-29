@@ -1,3 +1,3 @@
-Tony H. Wu Professor Su Tech-190 27 September 2023 Journal Entry 4
+Tony H. Wu Professor Su Tech-190 28 September 2023 Journal Entry 4
 After submitting my flappy bird project the week before and brainstorming my game over the weekend I have now started to work on my midterm project I  started with a rough outline of what the first level will look like along with adding the colliders to the levels so that the characters wont fall through the platforms and have imported the character that I am going to be using in the game currently the character already has movement code built into it so i am uncertain as to whether i should write my own code i am right now still deciding if the camera should follow my character or just show the whole map in the main camera.
 
