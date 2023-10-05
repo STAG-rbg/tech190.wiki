@@ -1,1 +1,2 @@
-Tony H. Wu Professor Su Tech-190 05 october 2023
+Tony H. Wu Professor Su Tech-190 05 October 2023
+After i finished a rough idea level layout after looking at the code for the player character i realized that it was overly complicated and i couldn't edit it so instead of working with it i deleted it and started from scratch i was able to code the movement of the character and added animation for the player characters idle, running and jumping movement.
