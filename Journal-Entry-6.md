@@ -1,0 +1,2 @@
+Tony H. Wu Professor Su Tech-190 11 October 2023 Journal Entry 6
+After the last week of working on my level design i realized that it looked really plain and boring and that i couldn't understand what the code for my player character was so i decided to start from scratch on everything i first started with building my characters programming so i redid all the basic movements and combat after that i installed a new level pack and improved on the look of the level after 
