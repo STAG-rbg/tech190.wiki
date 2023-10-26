@@ -1,0 +1,3 @@
+Tony H. Wu Professor Su Tech-190 26 October 2023 Journal Entry 6
+I was struggling with my characters script as issues like the attack animation and attack damage alongside other problems with my enemy AI script i will ask for the tutors help with the AI and character attack animation and damage.
+After talking with the tutor and him sorting out my code i was able to fix my characters damage cycle while there is also an attack delay for it so it isn't spammed  next week i will ask the tutor for another session in order to finish my AI script and also the characters health and it being translated into the health bar in the corner of the screen.
