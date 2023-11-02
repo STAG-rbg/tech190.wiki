@@ -1,2 +1,2 @@
 Tony H. Wu Professor Su Tech-190 2 November 2023 Journal Entry 8
-After 
+After copying and pasting my enemy i do not know how but for some reason the player characters attack animals dont play and i have an issue where even if the bandits swing animation does not play it still damages the player making it extremely unfair my plan is to discuss my issue with the tutor to see if he can fix this issue also i need to get the enemy tracking situation resolved.
