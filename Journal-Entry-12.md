@@ -1,1 +1,3 @@
-Tony H. Wu Professor Su Tech-190 16 November 2023 Journal Entry 12
+Tony H. Wu Professor Su Tech-190 7 December 2023 Journal Entry 12
+After all the work that i am almost complete with the last level i am currently running into an issue with the door that starts the boss level is not working as well as the boss constantly following the player as well as the boss needing a secondary attack meaning that if i edit the script it will also affect the normal enemies in the level.
+After i talked with joseph i resolved it by adding another script to my game allowing for me to add the extra 2nd attack where the boss launches fireballs at the player and i figured out how to resolve the door situation, i also added a feature that waits till 10 seconds after the player triggers the door then the boss starts attacking. and once the boss is defeated it will drop an object that once collected will send the player back to the main menu screen.
